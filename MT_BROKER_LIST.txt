@@ -12,6 +12,7 @@ MT4|Exness|https://download.mql5.com/cdn/web/exness.technologies.ltd/mt4/exness4
 MT4|FBS|https://download.mql5.com/cdn/web/fbs.markets.inc/mt4/fbs4setup.exe
 MT4|Firewoodfx|https://download.mql5.com/cdn/web/firewood.global.ltd/mt4/firewoodfx4setup.exe
 MT4|FTMO|https://download.mql5.com/cdn/web/ftmo.global.markets/mt4/ftmo4setup.exe
+MT4|FundedNext|https://download.mql5.com/cdn/web/fundednext.ltd/mt4/fundednext4setup.exe
 MT4|FX Clearing|https://download.mql5.com/cdn/web/fxcl.markets.ltd/mt4/fxcl4setup.exe
 MT4|FXTM|https://download.mql5.com/cdn/web/16626/mt4/forextimefxtm4setup.exe
 MT4|Headway|https://download.mql5.com/cdn/web/jarocel.pty.ltd/mt4/headway4setup.exe
